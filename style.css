@@ -12,3 +12,7 @@ p,li{color:var(--soft)}
 a{color:var(--accent)}
 .thanks{font-size:19px;font-weight:300;text-align:center;color:#2E2860}
 footer{text-align:center;font-size:13px;color:var(--label)}
+
+.store-badge{margin:1.25rem 0}
+.store-btn{display:inline-block;padding:.8rem 1.4rem;border-radius:999px;background:#111;color:#fff !important;text-decoration:none !important;font-weight:600;letter-spacing:.01em}
+.store-btn:hover{opacity:.9}
